@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iglesia Vástago</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"><style>
+    :root {
+        --pistacho: #93C572;
+        --cerceta: #0f766e;
+        --crema: #F5F1E8;
+        --oscuro: #1c1c1c;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: var(--crema);
+        color: var(--oscuro);
+        line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    nav {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        background: rgba(245, 241, 232, 0.9);
+        backdrop-filter: blur(8px);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    nav h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.3rem;
+        color: var(--cerceta);
+        letter-spacing: 2px;
+    }
+
+    nav a {
+        text-decoration: none;
+        margin-left: 25px;
+        color: var(--oscuro);
+        font-size: 0.9rem;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: var(--cerceta);
+    }
+
+    /* HERO */
+    header {
+        height: 100vh;
+        background: linear-gradient(135deg, var(--cerceta), #134e4a);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        color: white;
+    }
+
+    header h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 3rem;
+        letter-spacing: 4px;
+        margin-bottom: 20px;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+
+    header p {
+        font-weight: 300;
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    .btn {
+        padding: 12px 30px;
+        background: var(--pistacho);
+        color: var(--oscuro);
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: white;
+    }
+
+    section {
+        padding: 100px 20px;
+        max-width: 1100px;
+        margin: auto;
+        text-align: center;
+    }
+
+    h3 {
+        font-family: 'Playfair Display', serif;
+        font-size: 2rem;
+        color: var(--cerceta);
+        margin-bottom: 20px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .card {
+        background: white;
+        padding: 40px 30px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+    }
+
+    .versiculo {
+        font-style: italic;
+        margin-top: 30px;
+        color: #555;
+    }
+
+    footer {
+        background: var(--cerceta);
+        color: white;
+        text-align: center;
+        padding: 30px;
+        font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+        header h2 { font-size: 2.2rem; }
+        nav { padding: 15px 20px; }
+    }
+</style>
+
+</head>
+<body><nav>
+    <h1>VÁSTAGO</h1>
+    <div>
+        <a href="#vision">Visión</a>
+        <a href="#reuniones">Reuniones</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav><header>
+    <h2>No todo lo que inicia mal<br>debe terminar mal</h2>
+    <p>Una iglesia que restaura, levanta y establece propósito.</p>
+    <a href="#vision" class="btn">Conócenos</a>
+</header><section id="vision">
+    <h3>Nuestra Visión</h3>
+    <p>Ser una iglesia que restaura vidas, forma discípulos y transforma generaciones en nuestra ciudad.</p>
+    <p class="versiculo">"He aquí, yo hago cosa nueva" – Isaías 43:19</p>
+</section><section id="reuniones">
+    <h3>Reuniones</h3>
+    <div class="grid">
+        <div class="card">
+            <h4>Domingos</h4>
+            <p>Culto General<br>11:00 AM</p>
+        </div>
+        <div class="card">
+            <h4>Miércoles</h4>
+            <p>Clase Bíblica<br>8:00 PM</p>
+        </div>
+        <div class="card">
+            <h4>Viernes</h4>
+            <p>Reunión de Oración<br>8:00 PM</p>
+            <p style="margin-top:10px; font-size:0.9rem; color:#0f766e; font-weight:500;">
+                (Se realiza cada 15 días)
+            </p>
+        </div>
+    </div>
+</section><section id="contacto">
+    <h3>Contacto</h3>
+    <p>Ciudad de México</p>
+    <p>Email: iglesiavastago26@gmail.com</p>
+    <br>
+    <a href="mailto:iglesiavastago26@gmail.com" class="btn">Enviar Mensaje</a>
+</section><footer>
+    © 2026 Iglesia Vástago · Todos los derechos reservados
+</footer></body>
+</html>
